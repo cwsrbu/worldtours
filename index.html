@@ -26,13 +26,18 @@ a{color:inherit;text-decoration:none}
 .scene{position:absolute;inset:0;opacity:0;transition:opacity .8s;background-color:var(--navy2)}
 .scene::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,20,36,.82),rgba(8,20,36,.32) 60%,rgba(8,20,36,.48))}
 
-/* Hero photos and thumbnails (Figma URLs) */
-.sc1,.t1{background:url("https://www.figma.com/api/mcp/asset/f670db59-2023-4d69-8bc0-66f81f816605.jpg") center / cover no-repeat}
-.sc2,.t2{background:url("https://www.figma.com/api/mcp/asset/6746af4f-53d4-48ab-987b-b72a4829d6c3.jpg") center / cover no-repeat}
-.sc3,.t3{background:url("https://www.figma.com/api/mcp/asset/a656fc2f-f94b-4edd-b246-72ea60392938.jpg") center / cover no-repeat}
-.sc4,.t4{background:url("https://www.figma.com/api/mcp/asset/a78c66a3-feca-4ba2-b201-0dfa1679fa54.jpg") center / cover no-repeat}
-.sc5,.t5{background:url("https://www.figma.com/api/mcp/asset/83678d8f-1a62-4d3d-8c26-c02f34aea412.jpg") center / cover no-repeat}
-.sc6,.t6{background:url("https://www.figma.com/api/mcp/asset/59213eb3-b3f7-4cbf-aa62-8c1eb9dc2623.jpg") center / cover no-repeat}
+.sc1{background:url("https://images.pexels.com/photos/29493118/pexels-photo-29493118.jpeg?auto=compress&cs=tinysrgb&w=1600") center / cover no-repeat}
+.sc2{background:url("https://images.pexels.com/photos/14573824/pexels-photo-14573824.jpeg?auto=compress&cs=tinysrgb&w=1600") center / cover no-repeat}
+.sc3{background:url("https://images.pexels.com/photos/6871874/pexels-photo-6871874.jpeg?auto=compress&cs=tinysrgb&w=1600") center / cover no-repeat}
+.sc4{background:url("https://images.pexels.com/photos/962464/pexels-photo-962464.jpeg?auto=compress&cs=tinysrgb&w=1600") center / cover no-repeat}
+.sc5{background:url("https://images.pexels.com/photos/1287460/pexels-photo-1287460.jpeg?auto=compress&cs=tinysrgb&w=1600") center / cover no-repeat}
+.sc6{background:url("https://images.pexels.com/photos/6119959/pexels-photo-6119959.jpeg?auto=compress&cs=tinysrgb&w=1600") center / cover no-repeat}
+.t1{background:url("https://images.pexels.com/photos/29493118/pexels-photo-29493118.jpeg?auto=compress&cs=tinysrgb&w=300") center / cover no-repeat}
+.t2{background:url("https://images.pexels.com/photos/14573824/pexels-photo-14573824.jpeg?auto=compress&cs=tinysrgb&w=300") center / cover no-repeat}
+.t3{background:url("https://images.pexels.com/photos/6871874/pexels-photo-6871874.jpeg?auto=compress&cs=tinysrgb&w=300") center / cover no-repeat}
+.t4{background:url("https://images.pexels.com/photos/962464/pexels-photo-962464.jpeg?auto=compress&cs=tinysrgb&w=300") center / cover no-repeat}
+.t5{background:url("https://images.pexels.com/photos/1287460/pexels-photo-1287460.jpeg?auto=compress&cs=tinysrgb&w=300") center / cover no-repeat}
+.t6{background:url("https://images.pexels.com/photos/6119959/pexels-photo-6119959.jpeg?auto=compress&cs=tinysrgb&w=300") center / cover no-repeat}
 
 #s1:checked~.sc1,#s2:checked~.sc2,#s3:checked~.sc3,
 #s4:checked~.sc4,#s5:checked~.sc5,#s6:checked~.sc6{opacity:1}
@@ -42,7 +47,7 @@ header{position:relative;z-index:3;display:flex;align-items:center;justify-conte
 .logo span{color:var(--gold)}
 nav{display:flex;gap:clamp(.9rem,2.5vw,2.2rem);flex-wrap:wrap}
 nav a{padding:.25rem 0;border-bottom:2px solid transparent;font-weight:500;opacity:.9}
-nav a:hover,nav a.on{color:var(--gold);border-color:var(--gold);opacity:1}
+nav a:hover{color:var(--gold);border-color:var(--gold);opacity:1}
 
 .stage{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:2rem;align-items:end;padding:2rem clamp(1rem,5vw,4rem) 3rem}
 .copies{display:grid;align-self:center}
@@ -58,7 +63,6 @@ h1{font:800 clamp(2.8rem,7vw,5.2rem)/1.02 var(--serif);margin:0 0 1rem}
 .card{display:block;flex:1 1 0;min-width:78px;max-width:120px;cursor:pointer;text-align:center;font-size:.82rem}
 .thumb{display:block;aspect-ratio:3/4;border-radius:12px;border:3px solid rgba(255,255,255,.25);background-color:var(--navy2);transition:transform .3s,border-color .3s}
 .card:hover .thumb{transform:translateY(-6px)}
-
 .card b{display:block;margin-top:.5rem;font-weight:500;opacity:.85}
 #s1:checked~.stage .k1 .thumb,#s2:checked~.stage .k2 .thumb,#s3:checked~.stage .k3 .thumb,
 #s4:checked~.stage .k4 .thumb,#s5:checked~.stage .k5 .thumb,#s6:checked~.stage .k6 .thumb{border-color:var(--gold);transform:translateY(-10px)}
@@ -90,7 +94,7 @@ h2{font:800 clamp(1.8rem,4vw,2.6rem)/1.15 var(--serif);margin:0 0 .5rem}
 .band .tour p{color:#b8c7d6}
 .band .price small{color:#b8c7d6}
 
-/* ----- Bookingform ----- */
+/* ----- Booking form ----- */
 .form{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:clamp(1.2rem,3vw,2rem)}
 label.f{display:flex;flex-direction:column;gap:.35rem;font-weight:500;font-size:.92rem}
 .f input,.f select,.f textarea{font:inherit;padding:.7rem .8rem;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--text);width:100%}
@@ -109,7 +113,6 @@ footer b{color:#fff;font-family:var(--serif)}
 </head>
 <body>
 
-<!--msinpg-->
 <div class="hero" id="home">
   <input type="radio" name="s" id="s1" checked aria-label="Burj Khalifa">
   <input type="radio" name="s" id="s2" aria-label="Phi-Phi Islands">
@@ -123,7 +126,7 @@ footer b{color:#fff;font-family:var(--serif)}
   <header>
     <a class="logo" href="#home">World<span>Tours</span></a>
     <nav aria-label="Main">
-      <a class="on" href="#home">Home</a>
+      <a href="#home">Home</a>
       <a href="#destinations">Destinations</a>
       <a href="#honeymoon">Honeymoon Deals</a>
       <a href="#foreigner">Foreigner Tours</a>
@@ -176,108 +179,103 @@ footer b{color:#fff;font-family:var(--serif)}
   </div>
 </div>
 
-<!-- DEST-->
 <section id="destinations">
   <div class="wrap">
     <h2>Popular destinations</h2>
     <p class="lead">Small groups, local guides and flexible dates. Prices are per person, based on two sharing.</p>
     <div class="grid">
       <article class="tour">
-        <img class="pic" src="https://www.figma.com/api/mcp/asset/164e54cd-512b-420b-98c6-5742ae6a7d0b.jpg" alt="Okavango Delta safari in Botswana" loading="lazy">
+        <img class="pic" src="https://images.pexels.com/photos/5125390/pexels-photo-5125390.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Elephants at sunset on safari in Botswana" loading="lazy">
         <div class="body"><h3>Okavango Delta, Botswana</h3><p>7 days · safari, mokoro canoe, camp stays</p><div class="row"><span class="price">$2,450 <small>/ person</small></span><a class="book" href="#book">Book</a></div></div>
       </article>
       <article class="tour">
-        <img class="pic" src="https://www.figma.com/api/mcp/asset/7033daa9-4763-4204-82a6-8eac806aef54.jpg" alt="Lake Como and Dolomites in Italy" loading="lazy">
+        <img class="pic" src="https://images.pexels.com/photos/745204/pexels-photo-745204.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Lake Como with mountains in Italy" loading="lazy">
         <div class="body"><h3>Lake Como &amp; Dolomites, Italy</h3><p>8 days · villages, hiking, ferry rides</p><div class="row"><span class="price">$1,980 <small>/ person</small></span><a class="book" href="#book">Book</a></div></div>
       </article>
       <article class="tour">
-        <img class="pic" src="https://www.figma.com/api/mcp/asset/a656fc2f-f94b-4edd-b246-72ea60392938.jpg" alt="Limestone karsts in Ha Long Bay, Vietnam" loading="lazy">
+        <img class="pic" src="https://images.pexels.com/photos/6871874/pexels-photo-6871874.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Limestone karsts in Ha Long Bay, Vietnam" loading="lazy">
         <div class="body"><h3>Ha Long Bay, Vietnam</h3><p>5 days · cruise, kayaking, cooking class</p><div class="row"><span class="price">$1,150 <small>/ person</small></span><a class="book" href="#book">Book</a></div></div>
       </article>
       <article class="tour">
-        <img class="pic" src="https://www.figma.com/api/mcp/asset/2865a99f-f0b1-4cf8-b1fa-69cd829eb5de.jpg" alt="Ancient temples and hot air balloons in Bagan, Myanmar" loading="lazy">
+        <img class="pic" src="https://images.pexels.com/photos/18152639/pexels-photo-18152639.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Hot air balloons over ancient temples in Bagan, Myanmar" loading="lazy">
         <div class="body"><h3>Bagan, Myanmar</h3><p>6 days · sunrise balloons, temples, river</p><div class="row"><span class="price">$1,720 <small>/ person</small></span><a class="book" href="#book">Book</a></div></div>
       </article>
     </div>
   </div>
 </section>
 
-<!-- HNYMOON -->
 <section class="band" id="honeymoon">
   <div class="wrap">
     <h2>Honeymoon deals</h2>
     <p class="lead">Private transfers, a room upgrade and a candlelit dinner are included in every package.</p>
     <div class="grid">
       <article class="tour">
-        <img class="pic" src="https://www.figma.com/api/mcp/asset/78525c50-1e22-4211-8da2-9939f4154c49.jpg" alt="Private pool villa in Bali" loading="lazy">
+        <img class="pic" src="https://images.pexels.com/photos/2480608/pexels-photo-2480608.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Private pool villa in Bali" loading="lazy">
         <div class="body"><h3>Bali Romance</h3><p>7 nights · villa with pool, spa day</p><div class="row"><span class="price">$2,300 <small>/ couple</small></span><a class="book" href="#book">Book</a></div></div>
       </article>
       <article class="tour">
-        <img class="pic" src="https://www.figma.com/api/mcp/asset/83678d8f-1a62-4d3d-8c26-c02f34aea412.jpg" alt="Overwater bungalow in the Maldives" loading="lazy">
+        <img class="pic" src="https://images.pexels.com/photos/1287460/pexels-photo-1287460.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Overwater bungalows in the Maldives" loading="lazy">
         <div class="body"><h3>Maldives Escape</h3><p>5 nights · overwater bungalow, snorkelling</p><div class="row"><span class="price">$3,900 <small>/ couple</small></span><a class="book" href="#book">Book</a></div></div>
       </article>
       <article class="tour">
-        <img class="pic" src="https://www.figma.com/api/mcp/asset/59213eb3-b3f7-4cbf-aa62-8c1eb9dc2623.jpg" alt="Scenic mountain chalet in the Swiss Alps" loading="lazy">
+        <img class="pic" src="https://images.pexels.com/photos/6119959/pexels-photo-6119959.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Wooden chalets in the Swiss Alps" loading="lazy">
         <div class="body"><h3>Swiss Alps Retreat</h3><p>6 nights · chalet, scenic trains</p><div class="row"><span class="price">$4,200 <small>/ couple</small></span><a class="book" href="#book">Book</a></div></div>
       </article>
     </div>
   </div>
 </section>
 
-<!-- FOREIGN TOURS -->
 <section id="foreigner">
   <div class="wrap">
     <h2>Foreigner tours</h2>
     <p class="lead">Visiting India? We handle visa guidance, airport pickup, English-speaking guides and hotel bookings.</p>
     <div class="grid">
       <article class="tour">
-        <img class="pic" src="https://www.figma.com/api/mcp/asset/d873a7e1-9043-4aec-9679-ddef78ed22fd.jpg" alt="Taj Mahal and historic architecture of India's Golden Triangle" loading="lazy">
+        <img class="pic" src="https://images.pexels.com/photos/3881104/pexels-photo-3881104.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Taj Mahal in Agra, India" loading="lazy">
         <div class="body"><h3>Golden Triangle</h3><p>6 days · Delhi, Agra, Jaipur</p><div class="row"><span class="price">$690 <small>/ person</small></span><a class="book" href="#book">Book</a></div></div>
       </article>
       <article class="tour">
-        <img class="pic" src="https://www.figma.com/api/mcp/asset/397484ee-9ba8-4cea-9b58-ece2b33296e8.jpg" alt="Bengal tiger safari in Central India" loading="lazy">
+        <img class="pic" src="https://images.pexels.com/photos/30188584/pexels-photo-30188584.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Bengal tiger in an Indian forest" loading="lazy">
         <div class="body"><h3>Wildlife of Central India</h3><p>5 days · Nagpur, Tadoba, Pench</p><div class="row"><span class="price">$740 <small>/ person</small></span><a class="book" href="#book">Book</a></div></div>
       </article>
       <article class="tour">
-        <img class="pic" src="https://www.figma.com/api/mcp/asset/a78c66a3-feca-4ba2-b201-0dfa1679fa54.jpg" alt="Traditional houseboat on the Kerala backwaters" loading="lazy">
+        <img class="pic" src="https://images.pexels.com/photos/962464/pexels-photo-962464.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Houseboat on the Kerala backwaters" loading="lazy">
         <div class="body"><h3>Kerala Backwaters</h3><p>6 days · houseboat, tea hills, beaches</p><div class="row"><span class="price">$810 <small>/ person</small></span><a class="book" href="#book">Book</a></div></div>
       </article>
     </div>
   </div>
 </section>
 
-<!-- CAR RENTALS -->
 <section class="band" id="cars">
   <div class="wrap">
     <h2>Car rentals</h2>
     <p class="lead">Self-drive or with a driver. Fuel-efficient cars, clear pricing and 24-hour roadside support.</p>
     <div class="grid">
       <article class="tour">
-        <img class="pic" src="https://www.figma.com/api/mcp/asset/878737f8-c63c-42b6-811c-3251eed0f46c.jpg" alt="4-seat hatchback rental car" loading="lazy">
+        <img class="pic" src="https://images.pexels.com/photos/1005633/pexels-photo-1005633.jpeg?auto=compress&cs=tinysrgb&w=800" alt="4-seat hatchback rental car" loading="lazy">
         <div class="body"><h3>Hatchback</h3><p>4 seats · AC · manual</p><div class="row"><span class="price">$28 <small>/ day</small></span><a class="book" href="#book">Reserve</a></div></div>
       </article>
       <article class="tour">
-        <img class="pic" src="https://www.figma.com/api/mcp/asset/24ce9cc1-e1fa-4dd8-a291-29b107a56b65.jpg" alt="5-seat automatic sedan rental car" loading="lazy">
+        <img class="pic" src="https://images.pexels.com/photos/39026217/pexels-photo-39026217.jpeg?auto=compress&cs=tinysrgb&w=800" alt="5-seat automatic sedan rental car" loading="lazy">
         <div class="body"><h3>Sedan</h3><p>5 seats · AC · automatic</p><div class="row"><span class="price">$42 <small>/ day</small></span><a class="book" href="#book">Reserve</a></div></div>
       </article>
       <article class="tour">
-        <img class="pic" src="https://www.figma.com/api/mcp/asset/32d52c70-655b-40d6-a8db-a23e9c07493a.jpg" alt="7-seat SUV rental car" loading="lazy">
+        <img class="pic" src="https://images.pexels.com/photos/29057945/pexels-photo-29057945.jpeg?auto=compress&cs=tinysrgb&w=800" alt="7-seat SUV rental car" loading="lazy">
         <div class="body"><h3>SUV</h3><p>7 seats · AC · automatic</p><div class="row"><span class="price">$65 <small>/ day</small></span><a class="book" href="#book">Reserve</a></div></div>
       </article>
       <article class="tour">
-        <img class="pic" src="https://www.figma.com/api/mcp/asset/a10d28d4-f70c-4bcd-9c3a-637c8ffbe1aa.jpg" alt="12-seat Tempo Traveller mini bus" loading="lazy">
+        <img class="pic" src="https://images.pexels.com/photos/30703624/pexels-photo-30703624.jpeg?auto=compress&cs=tinysrgb&w=800" alt="12-seat Tempo Traveller van" loading="lazy">
         <div class="body"><h3>Tempo traveller</h3><p>12 seats · AC · driver included</p><div class="row"><span class="price">$95 <small>/ day</small></span><a class="book" href="#book">Reserve</a></div></div>
       </article>
     </div>
   </div>
 </section>
 
-<!-- BOOKING FORM -->
 <section id="book">
   <div class="wrap">
     <h2>Book your trip</h2>
     <p class="lead">Fill in the form and we will email you a quote within 24 hours. No payment is taken now.</p>
-    <form class="form" action="mailto:bookings@example.com" method="post" enctype="text/plain">
+    <form class="form" action="mailto:bookings@gmail.com?subject=Booking%20request" method="post" enctype="text/plain">
       <label class="f">Full name<input type="text" name="name" required autocomplete="name"></label>
       <label class="f">Email<input type="email" name="email" required autocomplete="email"></label>
       <label class="f">Phone<input type="tel" name="phone" autocomplete="tel"></label>
@@ -287,16 +285,22 @@ footer b{color:#fff;font-family:var(--serif)}
           <optgroup label="Tours">
             <option>Burj Khalifa</option><option>Phi-Phi Islands</option><option>Ha Long Bay</option><option>Kerala</option>
             <option>Maldives</option><option>Swiss Alps</option><option>Okavango Delta</option><option>Lake Como &amp; Dolomites</option>
-            <option>Bagan</option><option>Bali Romance (honeymoon)</option><option>Golden Triangle</option>
+            <option>Bagan</option>
+          </optgroup>
+          <optgroup label="Honeymoon deals">
+            <option>Bali Romance (honeymoon)</option><option>Maldives Escape (honeymoon)</option><option>Swiss Alps Retreat (honeymoon)</option>
+          </optgroup>
+          <optgroup label="Foreigner tours">
+            <option>Golden Triangle</option><option>Wildlife of Central India</option><option>Kerala Backwaters</option>
           </optgroup>
           <optgroup label="Car rentals"><option>Hatchback</option><option>Sedan</option><option>SUV</option><option>Tempo traveller</option></optgroup>
         </select>
       </label>
-      <label class="f">Start Date<input type="date" name="start" required></label>
+      <label class="f">Start date<input type="date" name="start" required></label>
       <label class="f">Travellers<input type="number" name="travellers" min="1" max="20" value="2" required></label>
       <label class="f wide">Special requests<textarea name="notes" rows="4" placeholder="Dietary needs, room type, pickup city…"></textarea></label>
       <div class="wide"><button class="btn" type="submit">Send booking request</button>
-      <p class="note"> To receive bookings information check your registered Mail.</p></div>
+      <p class="note">This opens your email app with the request filled in. Press send there and we will reply within 24 hours.</p></div>
     </form>
   </div>
 </section>
@@ -305,5 +309,6 @@ footer b{color:#fff;font-family:var(--serif)}
   <div><b>WorldTours</b><br>Group and private tours, honeymoons and car rentals.</div>
   <div>bookings@gmail.com<br>+91 62720 04400</div>
 </footer>
+
 </body>
 </html>
